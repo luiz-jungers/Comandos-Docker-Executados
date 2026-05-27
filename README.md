@@ -1,4 +1,4 @@
-# 🐧 Testando na prática comandos no terminal do Linux (Ubuntu)
+# 🐋 Comandos Docker no terminal do Linux (Ubuntu)
 ## 📚 10 Comandos Essenciais do Docker
 
 Este repositório reúne 10 comandos Docker fundamentais executados diretamente no terminal do Linux (Ubuntu).
