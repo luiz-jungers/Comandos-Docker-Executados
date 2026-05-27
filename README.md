@@ -16,3 +16,15 @@ Este repositório reúne 10 comandos Docker fundamentais executados diretamente 
 <img width="999" height="668" alt="Image" src="https://github.com/user-attachments/assets/f2d5bb48-04de-457b-8efd-cc836fac7455" />
 
 ## 5. Executar um container Ubuntu
+<img width="1002" height="671" alt="Image" src="https://github.com/user-attachments/assets/cce2a34c-98b0-41ec-adf6-85c3cbd17019" />
+
+## 6. Executar container interativo
+<img width="1007" height="679" alt="Image" src="https://github.com/user-attachments/assets/4dbc8a96-fb66-4d3c-8585-d733b3a82be8" />
+
+## 7. Listar containers em execução
+<img width="1004" height="677" alt="Image" src="https://github.com/user-attachments/assets/5852a2ad-8e3b-4b48-ac8b-396c727b9249" />
+
+## 8. Listar todos os containers
+<img width="1010" height="676" alt="Image" src="https://github.com/user-attachments/assets/cc6ad426-e136-442b-9c82-5c9362f505a6" />
+
+## 9. 
