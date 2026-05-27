@@ -32,3 +32,8 @@ Este repositório reúne 10 comandos Docker fundamentais executados diretamente 
 
 ## 10. Lista todos os comandos disponíveis.
 <img width="1007" height="673" alt="Image" src="https://github.com/user-attachments/assets/5dbd7062-a0da-49f3-baa5-31f3b996b768" />
+
+---
+
+# ✅ Conclusão
+Este trabalho permitiu compreender, na prática, o funcionamento de comandos básicos do Docker através do terminal Linux. A execução dos 10 comandos ajudou no aprendizado sobre criação, gerenciamento e execução de containers, além da utilização de imagens e controle do ambiente virtualizado.
