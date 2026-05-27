@@ -27,4 +27,8 @@ Este repositório reúne 10 comandos Docker fundamentais executados diretamente 
 ## 8. Listar todos os containers
 <img width="1010" height="676" alt="Image" src="https://github.com/user-attachments/assets/cc6ad426-e136-442b-9c82-5c9362f505a6" />
 
-## 9. 
+## 9. Ver espaço usado pelo Docker
+<img width="994" height="666" alt="Image" src="https://github.com/user-attachments/assets/35da2b5e-39dd-4b59-a4ad-da48c99e5462" />
+
+## 10. Lista todos os comandos disponíveis.
+<img width="1007" height="673" alt="Image" src="https://github.com/user-attachments/assets/5dbd7062-a0da-49f3-baa5-31f3b996b768" />
